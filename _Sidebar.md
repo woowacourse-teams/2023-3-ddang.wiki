@@ -6,6 +6,6 @@
 
 [☁️ 프로젝트 소개](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%E2%98%81%EF%B8%8F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
 
-[🤙🏻 작업 방식](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%92%9A-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
+[🤙🏻 팀문화](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%92%9A-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
 
 [🗓️ 일정](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%97%93%EF%B8%8F-%EC%9E%91%EC%97%85-%EA%B3%84%ED%9A%8D%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4#%EC%9E%91%EC%97%85-%EA%B3%84%ED%9A%8D%EC%9D%B4-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80)
