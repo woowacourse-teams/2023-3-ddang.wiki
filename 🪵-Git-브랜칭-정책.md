@@ -9,7 +9,7 @@
 브랜치명 | 설명
 -- | --
 main | • 실제 운영 서버에 배포되는 브랜치
-develop | • 개발 서버에 배포되는 브랜치 <br>• main에서 분화되는 브랜치<br>• develop-an 브랜치와 develop-be 브랜치가 병합되는 브랜치<br>• 안드로이드와 백엔드 병합 시 문제가 발생한 경우 해당 브랜치에서 작업<br>• 안정화되면 main 브랜치로 병합
+develop | • 개발 서버에 배포되는 브랜치 <br>• main에서 분화되는 브랜치<br>• develop-an 브랜치와 develop-be 브랜치가 병합되는 브랜치<br>• 안드로이드와 백엔드 병합 시 문제가 발생한 경우 해당 브랜치에서 작업<br>• 안정화되면 main 브랜치로 squash merge를 하고 tag 추가
 develop-an | • develop에서 분화되는 브랜치<br>• 안드로이드 기능 개발 이후 기능들 병합 |  
 develop-be | • develop에서 분화되는 브랜치<br>• 백엔드 기능 개발 이후 기능들을 병합하는 브랜치 |  
 
