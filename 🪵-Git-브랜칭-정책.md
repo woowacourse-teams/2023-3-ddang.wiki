@@ -24,6 +24,10 @@ develop-be | • develop에서 분화되는 브랜치<br>• 백엔드 기능 �
     - main에서 분화되는 브랜치
     - main으로 병합
 
+### 브랜치 병합 방법
+    - feature -> develop-an은 squash&merge
+    - developAn -> develop은 그냥 merge
+    - develop -> main은 squash&merge
 
 ## 상황별 브랜치 대응 전략
 
