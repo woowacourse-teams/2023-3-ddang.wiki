@@ -13,3 +13,7 @@
 [🪵 Git 브랜칭 정책](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%AA%B5-Git-%EB%B8%8C%EB%9E%9C%EC%B9%AD-%EC%A0%95%EC%B1%85)
 
 [🗓️ 일정](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%97%93%EF%B8%8F-%EC%9E%91%EC%97%85-%EA%B3%84%ED%9A%8D%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4#%EC%9E%91%EC%97%85-%EA%B3%84%ED%9A%8D%EC%9D%B4-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80)
+
+#### 🎤 데모데이 발표 
+
+- [1차 데모데이 발표 자료](https://github.com/woowacourse-teams/2023-3-ddang/files/12986229/-1.-.pdf)
