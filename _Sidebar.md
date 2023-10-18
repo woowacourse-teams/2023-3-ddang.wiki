@@ -27,7 +27,7 @@
 
 - [1차 데모데이 회고 (23.07.07)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/1%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%ED%9A%8C%EA%B3%A0)
 - [2차 데모데이 회고 (23.07.21)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/2%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-- [3차 데모데이 회고 (23.08.04)]()
+- [3차 데모데이 회고 (23.08.04)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/3%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [4차 데모데이 회고 (23.08.18)]()
 - [5차 데모데이 회고 (23.09.22)]()
 
