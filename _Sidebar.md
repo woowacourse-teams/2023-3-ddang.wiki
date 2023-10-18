@@ -1,7 +1,5 @@
 ### 3-DDANG Docs
 
-[🔨 땅땅땅](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%94%A8-%EB%95%85%EB%95%85%EB%95%85#-%EB%95%85%EB%95%85%EB%95%85-%EC%A4%91%EA%B3%A0-%EB%AC%BC%ED%92%88-%ED%8C%90%EB%A7%A4%EA%B0%80%EA%B2%A9%EC%9D%84-%EC%A4%91%EA%B3%A0%EB%A1%9C-%EA%B2%B0%EC%A0%95%ED%95%9C%EB%8B%A4)
-
 [📜 팀그라운드 룰](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%93%9C-%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EB%95%85%EB%95%85%EB%95%85%EC%97%90%EC%84%9C-%EC%82%AC%EB%9E%91%EB%B0%9B%EB%8A%94-9%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95-)
 
 [👩‍👩‍👧‍👦 팀원](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80%EC%9B%90%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
