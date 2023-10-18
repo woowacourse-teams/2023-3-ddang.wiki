@@ -10,12 +10,12 @@
 
 [🪵 Git 브랜칭 정책](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%AA%B5-Git-%EB%B8%8C%EB%9E%9C%EC%B9%AD-%EC%A0%95%EC%B1%85)
 
-### 📖 용어 사전
+## 📖 용어 사전
 
 - [도메인 용어 사전](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%93%96-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
 
 
-### 🎤 데모데이 발표 
+## 🎤 데모데이 발표 
 
 - [1차 데모데이 (23.06.27 ~ 23.07.07)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/1%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 - [2차 데모데이 (23.07.10 ~ 23.07.21)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/2%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C)
@@ -23,7 +23,7 @@
 - [4차 데모데이 (23.08.07 ~ 23.08.18)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/4%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C)
 - [5차 데모데이 (23.08.07 ~ 23.08.18)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/5%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C)
 
-### 📝 회고록
+## 📝 회고록
 
 - [1차 데모데이 회고 (23.07.07)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/1%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%ED%9A%8C%EA%B3%A0)
 - [2차 데모데이 회고 (23.07.21)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/2%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
