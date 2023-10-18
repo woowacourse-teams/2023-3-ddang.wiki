@@ -14,6 +14,10 @@
 
 [🗓️ 일정](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%97%93%EF%B8%8F-%EC%9E%91%EC%97%85-%EA%B3%84%ED%9A%8D%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4#%EC%9E%91%EC%97%85-%EA%B3%84%ED%9A%8D%EC%9D%B4-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80)
 
+### 📖 용어 사전
+
+- [도메인 용어 사전](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%93%96-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
+
 
 ### 🎤 데모데이 발표 
 
@@ -30,7 +34,3 @@
 - [3차 데모데이 회고 (23.08.04)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/3%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [4차 데모데이 회고 (23.08.18)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/4%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [5차 데모데이 회고 (23.09.22)](https://github.com/woowacourse-teams/2023-3-ddang/wiki/5%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-
-### 📖 용어 사전
-
-- [백엔드 용어 사전](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%93%96-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
