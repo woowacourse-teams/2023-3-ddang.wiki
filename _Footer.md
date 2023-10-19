@@ -1,0 +1,5 @@
+### 백엔드
+
+| <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=OpenJDK&logoColor=white"/><br/> 김지민(지토)| <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=OpenJDK&logoColor=white"/><br/>  임정수(제이미)| <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=OpenJDK&logoColor=white"/><br/>  권예진(엔초)| <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=OpenJDK&logoColor=white"/><br/>  최승원(메리)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white"/><br/>  이소정(글로)| <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white"/><br/>  송혜민(둘리)| <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white"/><br/>  고명진(멘델)|
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|[apptie](https://github.com/apptie)|[JJ503](https://github.com/JJ503)|[kwonyj1022](https://github.com/kwonyj1022)|[swonny](https://github.com/swonny)|[ippnsj](https://github.com/ippnsj)|[hyemdooly](https://github.com/hyemdooly)|[rhthrhrl0](https://github.com/rhthrhrl0)|
