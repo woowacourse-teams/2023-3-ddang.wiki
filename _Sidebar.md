@@ -32,6 +32,10 @@
 
 # Android
 
+### 🤝🏻 기술
+- [🤝🏻 코드 컨벤션](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [🤝🏻 안드로이드 기술스택 및 사용 이유](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
+
 # 협업 과정
 
 <details>
