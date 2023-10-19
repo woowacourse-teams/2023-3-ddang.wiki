@@ -1319,5 +1319,930 @@ Content-Type: application/json
   </div>
 </details>
 
+<details markdown="1">
+  <summary><h2>채팅 API</h2></summary>
+  <div>
+
+
+### 채팅방 등록
+
+**request**
+
+`POST` /chattings
+
+```java
+POST /chattings HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+
+{
+  "auctionId" : 1
+}
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | auctionId | Number | 연관된 경매 ID | O |
+
+**response**
+
+```java
+HTTP/1.1 201 Created
+Location: /chattings/1
+Content-Type: application/json
+
+{
+  "chatRoomId" : 1
+}
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | chatRoomId | Number | 생성된 채팅방 ID | O |
+
+### 채팅방 목록 조회
+
+**request**
+
+`GET` /chattings
+
+```java
+GET /chattings HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보
+    액세스 토큰으로 인증 요청 | O |
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+[
+	{
+	  "id" : 1,
+	  "chatPartner" : {
+	    "id" : 2,
+	    "name" : "구매자1",
+	    "profileImage" : "http://localhost:8080/users/images/2"
+	  },
+	  "auction" : {
+	    "id" : 1,
+	    "title" : "경매1",
+	    "image" : "http://localhost:8080/auctions/images/1",
+	    "price" : 10000
+	  },
+	  "lastMessage" : {
+	    "createdAt" : "2023-10-15T21:12:16",
+	    "contents" : "메시지1"
+	  },
+	  "isChatAvailable" : true
+	}, {
+	  "id" : 2,
+	  "chatPartner" : {
+	    "id" : 3,
+	    "name" : "구매자2",
+	    "profileImage" : "http://localhost:8080/users/images/3"
+	  },
+	  "auction" : {
+	    "id" : 2,
+	    "title" : "경매2",
+	    "image" : "http://localhost:8080/auctions/images/1",
+	    "price" : 20000
+	  },
+	  "lastMessage" : {
+	    "createdAt" : "2023-10-15T21:12:16",
+	    "contents" : "메시지2"
+	  },
+	  "isChatAvailable" : true
+	}
+]
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | [] | Array | 자신이 참여한 채팅방 목록 | O |
+    | [].id | Number | 채팅방 ID | O |
+    | [].chatPartner | Object | 채팅 상대방 | O |
+    | [].chatPartner.id | Number | 채팅 상대방 ID | O |
+    | [].chatPartner.name | String | 채팅 상대방 이름 | O |
+    | [].chatPartner.profileImage | String | 채팅 상대방 프로필 사진 | O |
+    | [].auction | Object | 채팅방과 연관된 경매 | O |
+    | [].auction.id | Number | 경매 ID | O |
+    | [].auction.title | String | 경매 제목 | O |
+    | [].auction.image | String | 경매 대표 사진 | O |
+    | [].auction.price | Number | 낙찰가 | O |
+    | [].lastMessage | Object | 마지막으로 전송된 메시지 | O |
+    | [].lastMessage.createdAt | String | 메시지를 보낸 시간 | O |
+    | [].lastMessage.contents | String | 메시지 내용 | O |
+    | [].isChatAvailable | Boolean | 채팅 가능 여부 | O |
+
+### 채팅방 상세 조회
+
+**request**
+
+`GET` /chattings/{chatRoomId}
+
+```java
+GET /chattings/1 HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "id" : 1,
+  "chatPartner" : {
+    "id" : 1,
+    "name" : "판매자",
+    "profileImage" : "http://localhost:8080/users/images/1"
+  },
+  "auction" : {
+    "id" : 1,
+    "title" : "경매1",
+    "image" : "http://localhost:8080/auctions/images/1",
+    "price" : 10000
+  },
+  "isChatAvailable" : true
+}
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | id | Number | 채팅방 ID | O |
+    | auction | Object | 채팅방과 연관된 경매 | O |
+    | auction.id | Number | 경매 ID | O |
+    | auction.title | String | 경매 제목 | O |
+    | auction.image | String | 경매 대표 사진 URL | O |
+    | auction.price | Number | 낙찰가 | O |
+    | chatPartner | Object | 채팅 상대방 | O |
+    | chatPartner.id | Number | 채팅 상대방 ID | O |
+    | chatPartner.name | String | 채팅 상대방 이름 | O |
+    | chatPartner.profileImage | String | 채팅 상대방 프로필 사진 URL | O |
+    | isChatAvailable | Boolean | 채팅 가능 여부 | O |
+
+### 메시지 전송
+
+**request**
+
+`POST` /chattings/{chatRoomId}/messages
+
+```java
+POST /chattings/1/messages HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+
+{
+  "receiverId" : 1,
+  "contents" : "메시지 내용"
+}
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | receiverId | Number | 메시지 수신자 ID | O |
+    | contents | String | 메시지 내용 | O |
+
+**response**
+
+```java
+HTTP/1.1 201 Created
+Location: /chattings/1
+Content-Type: application/json
+
+{
+  "id" : 1
+}
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | id | Number | 메시지 보내진 채팅방 ID | O |
+
+### 메시지 목록 조회
+
+**request**
+
+`GET` /chattings/{chatRoomId}/messages?lastMessageId={id}
+
+```java
+GET /chattings/1/messages?lastMessageId=1 HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+[
+	{
+	  "id" : 1,
+	  "createdAt" : "2023-10-15T21:12:16",
+	  "isMyMessage" : true,
+	  "contents" : "메시지내용"
+	}
+]
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | [] | Array | 하나의 채팅방 내의 메시지 목록 (lastMessageId가 포함되어 있다면 lastMessageId 이후의 메시지 목록<br>없다면 빈 배열이 반환된다 | O |
+    | [].id | Number | 메시지 ID | O |
+    | [].createdAt | String | 메시지를 보낸 시간 | O |
+    | [].isMyMessage | Boolean | 조회를 요청한 사람이 보낸 메시지인지 여부 | O |
+    | [].contents | String | 메시지 내용 | O |
+
+  </div>
+</details>
+
+<details markdown="1">
+  <summary><h2>유저 상호 평가 API</h2></summary>
+  <div>
+
+
+### 사용자 평가 등록
+
+**request**
+
+`POST` /reviews
+
+```java
+POST /reviews HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+
+{
+  "auctionId" : 1,
+  "targetId" : 2,
+  "content" : "친절하다.",
+  "score" : 5.0
+}
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | auctionId | Number | 거래한 경매 ID | O |
+    | targetId | Number | 평가 대상 ID | O |
+    | score | Number | 평가 점수 | O |
+    | content | String | 평가 내용 | O |
+
+**response**
+
+```java
+HTTP/1.1 201 Created
+Location: /reviews/1
+```
+
+### 지정한 평가 아이디에 해당하는 평가 조회
+
+**request**
+
+`GET` /auctions/{auctionId}/reviews
+
+```java
+GET /reviews/2 HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "score" : 5.0,
+  "content" : "친절하다."
+}
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | score | Number | 평가 점수 | O |
+    | content | String | 평가 내용 | O |
+
+### 지정한 사용자가 받은 평가 목록 조회
+
+**request**
+
+`GET` /reviews?userId={targetId}
+
+```java
+GET /reviews/users/3 HTTP/1.1
+Content-Type: application/json
+```
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+[
+	{
+	  "id" : 3,
+	  "writer" : {
+	    "id" : 2,
+	    "name" : "판매자2",
+	    "profileImage" : "http://localhost:8080/users/images/2"
+	  },
+	  "content" : "친절하다.",
+	  "score" : 5.0,
+	  "createdTime" : "2023-10-15T21:12:29"
+	}, {
+	  "id" : 2,
+	  "writer" : {
+	    "id" : 1,
+	    "name" : "판매자1",
+	    "profileImage" : "http://localhost:8080/users/images/1"
+	  },
+	  "content" : "친절하다.",
+	  "score" : 5.0,
+	  "createdTime" : "2023-10-15T21:12:29"
+	}
+]
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | [] | Array | 조회 대상 사용자가 받은 모든 평가 목록<br>없다면 빈 배열 반환 | O |
+    | [].id | Number | 사용자 평가 ID | O |
+    | [].writer.id | Number | 평가를 작성한 사용자의 ID | O |
+    | [].writer.name | String | 평가를 작성한 사용자의 이름 | O |
+    | [].writer.profileImage | String | 평가를 작성한 사용자의 프로필 이미지 url | O |
+    | [].content | String | 평가 내용 | O |
+    | [].score | Number | 평가 점수 | O |
+    | [].createdTime | String | 평가 작성 시간 | O |
+
+### 사용자가 경매 거래 상대에게 작성한 평가를 조회한다
+
+**request**
+
+```java
+GET /auctions/1/reviews HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "score" : 5.0,
+  "content" : "친절하다."
+}
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | score | Number | 평가 점수 | O |
+    | content | String | 평가 내용 | O |
+
+  </div>
+</details>
+
+<details markdown="1">
+  <summary><h2>신고 API</h2></summary>
+  <div>
+
+
+### 경매 신고 등록
+
+**request**
+
+`POST` /reports/auctions
+
+```java
+POST /reports/auctions HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+
+{
+  "auctionId" : 1,
+  "description" : "신고합니다"
+}
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | auctionId | Number | 신고할 경매 ID | O |
+    | description | String | 신고 내용 | O |
+
+**response**
+
+```java
+HTTP/1.1 201 Created
+Location: /auctions/1
+```
+
+### 경매 신고 조회
+
+**request**
+
+`GET` /reports/auctions
+
+```java
+GET /reports/auctions HTTP/1.1
+Content-Type: application/json
+```
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "reports" : [ {
+    "id" : 1,
+    "reporter" : {
+      "id" : 2,
+      "name" : "회원1"
+    },
+    "createdTime" : "2023-10-15T21:12:26",
+    "auction" : {
+      "id" : 1,
+      "title" : "제목"
+    },
+    "description" : "신고합니다."
+  }, {
+    "id" : 2,
+    "reporter" : {
+      "id" : 3,
+      "name" : "회원2"
+    },
+    "createdTime" : "2023-10-15T21:12:26",
+    "auction" : {
+      "id" : 1,
+      "title" : "제목"
+    },
+    "description" : "신고합니다."
+  }, {
+    "id" : 3,
+    "reporter" : {
+      "id" : 4,
+      "name" : "회원3"
+    },
+    "createdTime" : "2023-10-15T21:12:26",
+    "auction" : {
+      "id" : 1,
+      "title" : "제목"
+    },
+    "description" : "신고합니다."
+  } ]
+}
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | reports.[] | Array | 모든 경매 신고 목록 | O |
+    | reports.[].id | Number | 경매 신고 글 ID | O |
+    | reports.[].reporter.id | Number | 경매 신고한 사용자의 ID | O |
+    | reports.[].reporter.name | String | 경매 신고한 사용자의 이름 | O |
+    | reports.[].createdTime | String | 경매 신고 시간 | O |
+    | reports.[].auction.id | Number | 신고한 경매 ID | O |
+    | reports.[].auction.title | String | 신고한 경매 제목 | O |
+    | reports.[].description | String | 신고 내용 | O |
+
+### 채팅방 신고 등록
+
+**request**
+
+`POST` /reports/chat-rooms
+
+```java
+POST /reports/chat-rooms HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+
+{
+  "chatRoomId" : 1,
+  "description" : "신고합니다"
+}
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | chatRoomId | Number | 신고할 채팅방 ID | O |
+    | description | String | 신고 내용 | O |
+
+**response**
+
+```java
+HTTP/1.1 201 Created
+Location: /chattings/1
+```
+
+### 채팅방 신고 조회
+
+**request**
+
+`GET` /reports/chat-rooms
+
+```java
+GET /reports/chat-rooms HTTP/1.1
+Content-Type: application/json
+```
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "reports" : [ {
+    "id" : 1,
+    "reporter" : {
+      "id" : 2,
+      "name" : "구매자1"
+    },
+    "createdTime" : "2023-10-15T21:12:27",
+    "chatRoom" : {
+      "id" : 1
+    },
+    "description" : "신고합니다."
+  }, {
+    "id" : 2,
+    "reporter" : {
+      "id" : 3,
+      "name" : "구매자2"
+    },
+    "createdTime" : "2023-10-15T21:12:27",
+    "chatRoom" : {
+      "id" : 1
+    },
+    "description" : "신고합니다."
+  }, {
+    "id" : 3,
+    "reporter" : {
+      "id" : 3,
+      "name" : "구매자2"
+    },
+    "createdTime" : "2023-10-15T21:12:27",
+    "chatRoom" : {
+      "id" : 1
+    },
+    "description" : "신고합니다."
+  } ]
+}
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | reports.[] | Array | 모든 채팅방 신고 목록 | O |
+    | reports.[].id | Number | 채팅방 신고 글 ID | O |
+    | reports.[].reporter.id | Number | 채팅방을 신고한 사용자의 ID | O |
+    | reports.[].reporter.name | String | 채팅방을 신고한 사용자의 이름 | O |
+    | reports.[].createdTime | String | 채팅방 신고 시간 | O |
+    | reports.[].chatRoom.id | Number | 신고한 채팅방 ID | O |
+    | reports.[].description | String | 신고 내용 | O |
+
+### 질문 신고 등록
+
+**request**
+
+`POST` /reports/questions
+
+```java
+POST /reports/questions HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+
+{
+  "auctionId" : 1,
+  "questionId" : 1,
+  "description" : "신고합니다."
+}
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | auctionId | Number | 질문의 경매 ID | O |
+    | questionId | Number | 신고할 질문 ID | O |
+    | description | String | 신고 내용 | O |
+
+**response**
+
+```java
+HTTP/1.1 201 Created
+Location: /auctions/1/questions
+```
+
+### 질문 신고 조회
+
+**request**
+
+`GET` /reports/questions
+
+```java
+GET /reports/questions HTTP/1.1
+Content-Type: application/json
+```
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "reports" : [ {
+    "id" : 1,
+    "reporter" : {
+      "id" : 2,
+      "name" : "구매자1"
+    },
+    "createdTime" : "2023-10-15T21:12:27",
+    "question" : {
+      "id" : 1
+    },
+    "description" : "신고합니다."
+  }, {
+    "id" : 2,
+    "reporter" : {
+      "id" : 2,
+      "name" : "구매자1"
+    },
+    "createdTime" : "2023-10-15T21:12:27",
+    "question" : {
+      "id" : 2
+    },
+    "description" : "신고합니다."
+  }, {
+    "id" : 3,
+    "reporter" : {
+      "id" : 2,
+      "name" : "구매자1"
+    },
+    "createdTime" : "2023-10-15T21:12:27",
+    "question" : {
+      "id" : 3
+    },
+    "description" : "신고합니다."
+  } ]
+}
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | reports.[] | Array | 모든 질문 신고 목록 | O |
+    | reports.[].id | Number | 질문 신고 글 ID | O |
+    | reports.[].reporter.id | Number | 질문을 신고한 사용자의 ID | O |
+    | reports.[].reporter.name | String | 질문을 신고한 사용자의 이름 | O |
+    | reports.[].createdTime | String | 질문 신고 시간 | O |
+    | reports.[].question.id | Number | 신고한 질문 ID | O |
+    | reports.[].description | String | 신고 내용 | O |
+
+### 답변 신고 등록
+
+**request**
+
+`POST` /reports/answers
+
+```java
+POST /reports/answers HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer accessToken
+
+{
+  "auctionId" : 1,
+  "answerId" : 1,
+  "description" : "신고합니다."
+}
+```
+
+- 헤더
+    
+    
+    | 이름 | 설명 | 필수 |
+    | --- | --- | --- |
+    | Authorization | 회원 Bearer 인증 정보<br>액세스 토큰으로 인증 요청 | O |
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | auctionId | Number | 질문의 경매 ID | O |
+    | answerId | Number | 신고할 답변 ID | O |
+    | description | String | 신고 내용 | O |
+
+**response**
+
+```java
+HTTP/1.1 201 Created
+Location: /auctions/1/questions
+```
+
+### 답변 신고 조회
+
+**request**
+
+`GET` /reports/answers
+
+```java
+GET /reports/answers HTTP/1.1
+Content-Type: application/json
+```
+
+**response**
+
+```java
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "reports" : [ {
+    "id" : 1,
+    "reporter" : {
+      "id" : 2,
+      "name" : "구매자1"
+    },
+    "createdTime" : "2023-10-15T21:12:27",
+    "answer" : {
+      "id" : 1
+    },
+    "description" : "신고합니다."
+  }, {
+    "id" : 2,
+    "reporter" : {
+      "id" : 2,
+      "name" : "구매자1"
+    },
+    "createdTime" : "2023-10-15T21:12:27",
+    "answer" : {
+      "id" : 2
+    },
+    "description" : "신고합니다."
+  }, {
+    "id" : 3,
+    "reporter" : {
+      "id" : 2,
+      "name" : "구매자1"
+    },
+    "createdTime" : "2023-10-15T21:12:27",
+    "answer" : {
+      "id" : 3
+    },
+    "description" : "신고합니다."
+  } ]
+}
+```
+
+- 본문
+    
+    
+    | 이름 | 타입 | 설명 | 필수 |
+    | --- | --- | --- | --- |
+    | reports.[] | Array | 모든 답변 신고 목록 | O |
+    | reports.[].id | Number | 답변 신고 글 ID | O |
+    | reports.[].reporter.id | Number | 답변을 신고한 사용자의 ID | O |
+    | reports.[].reporter.name | String | 답변을 신고한 사용자의 이름 | O |
+    | reports.[].createdTime | String | 답변 신고 시간 | O |
+    | reports.[].answer.id | Number | 신고한 답변 ID | O |
+    | reports.[].description | String | 신고 내용 | O |
+  </div>
+</details>
+
+
+
+
+
+
 
 
