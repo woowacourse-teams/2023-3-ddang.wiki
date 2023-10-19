@@ -12,8 +12,15 @@
 
 # Backend
 
-- [DB 다이어그램](https://github.com/woowacourse-teams/2023-3-ddang/wiki/DB-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+### 기술
+- [🤝🏻 코드 컨벤션](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [⚒️ 백엔드 기술스택 및 사용 이유](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
+
+### 기능
 - [📖 도메인 용어 사전](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%93%96-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
+- [🗺️ DB 다이어그램](https://github.com/woowacourse-teams/2023-3-ddang/wiki/DB-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [🔗 백엔드 비즈니스 로직 시퀀스 다이어그램](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%A1%9C%EC%A7%81-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [🚀 운영 서버 무중단 배포](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EC%9A%B4%EC%98%81-%EC%84%9C%EB%B2%84-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
 
 # Android
 
