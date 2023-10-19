@@ -2,7 +2,8 @@
 
 ### 👨🏻‍⚖️ 프로젝트 소개
 
-- [👨🏻‍⚖️ 프로젝트 소개](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%E2%98%81%EF%B8%8F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
+- [👨🏻‍⚖️ 서비스 소개](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EB%95%85%EB%95%85%EB%95%85-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C)
+- [👨🏻‍⚖️ 프로젝트 기획 배경](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%E2%98%81%EF%B8%8F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
 - [👨🏻‍⚖️ 땅땅땅 소개 카드 뉴스](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EB%95%85%EB%95%85%EB%95%85-%EC%86%8C%EA%B0%9C-%EC%B9%B4%EB%93%9C-%EB%89%B4%EC%8A%A4)
 
 ### 📜 팀 소개
