@@ -10,9 +10,12 @@
 
 [🪵 Git 브랜칭 정책](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%AA%B5-Git-%EB%B8%8C%EB%9E%9C%EC%B9%AD-%EC%A0%95%EC%B1%85)
 
-## 📖 용어 사전
+# Backend
 
-- [도메인 용어 사전](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%93%96-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
+- [DB 다이어그램](https://github.com/woowacourse-teams/2023-3-ddang/wiki/DB-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [📖 도메인 용어 사전](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%93%96-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
+
+# Android
 
 # 협업 과정
 
