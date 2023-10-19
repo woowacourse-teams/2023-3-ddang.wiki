@@ -1,10 +1,15 @@
 # 3-DDANG Docs
 
+### 👨🏻‍⚖️ 프로젝트 소개
+
+- [👨🏻‍⚖️ 프로젝트 소개](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%E2%98%81%EF%B8%8F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
+
+### 📜 팀 소개
+
 - [📜 팀그라운드 룰](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%93%9C-%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EB%95%85%EB%95%85%EB%95%85%EC%97%90%EC%84%9C-%EC%82%AC%EB%9E%91%EB%B0%9B%EB%8A%94-9%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95-)
-- [👩‍👩‍👧‍👦 👩‍👩‍👦 팀원](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80%EC%9B%90%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
-- [☁️ 프로젝트 소개](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%E2%98%81%EF%B8%8F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
-- [🤙🏻 팀문화](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%92%9A-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
-- [🪵 Git 브랜칭 정책](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%AA%B5-Git-%EB%B8%8C%EB%9E%9C%EC%B9%AD-%EC%A0%95%EC%B1%85)
+- [📜 팀원](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80%EC%9B%90%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
+- [📜 팀문화](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%92%9A-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D%EC%9D%84-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4)
+- [📜 Git 브랜칭 정책](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%F0%9F%AA%B5-Git-%EB%B8%8C%EB%9E%9C%EC%B9%AD-%EC%A0%95%EC%B1%85)
 
 # Backend
 
