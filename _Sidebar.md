@@ -23,7 +23,7 @@
 
 ### 🚀 인프라
 - [🚀 백엔드 인프라 아키텍처](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-- [🚀 CI CD]()
+- [🚀 백엔드 CI CD 아키텍처](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-CI-CD-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 - [🚀 운영 서버 무중단 배포](https://github.com/woowacourse-teams/2023-3-ddang/wiki/%EC%9A%B4%EC%98%81-%EC%84%9C%EB%B2%84-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
 
 # Android
